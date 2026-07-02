@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "name": "template-dual-config-json-loses",
+  "variables": {
+    "enabled": true,
+    "delimiter": "|",
+    "inquirerQuestions": [
+      { "name": "projectName", "type": "input", "default": "json-loses" }
+    ]
+  }
+}

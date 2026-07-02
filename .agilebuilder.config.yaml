@@ -1,0 +1,13 @@
+version: '1.0'
+name: template-dual-config
+description: YAML config (should win over JSON)
+variables:
+  enabled: true
+  delimiter: "%"
+  filePatterns:
+    mode: all
+  inquirerQuestions:
+    - name: projectName
+      type: input
+      required: true
+      default: yaml-wins
